@@ -1,0 +1,14 @@
+{
+  "name": "sample-trading-academy",
+  "version": "1.0.0",
+  "description": "SAMPLE Trading Academy — Physical Financial Markets Training Institute & Membership Website",
+  "private": true,
+  "scripts": {
+    "start": "node server/src/index.js",
+    "dev": "node server/src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Membership Plans &amp; Schedules — SAMPLE Trading Academy</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script src="./theme-init.js"></script>
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./layout.css">
+  <link rel="stylesheet" href="./pages.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-eyebrow">Classroom Membership</div>
+        <h1>Membership Plans &amp; Batch Schedules</h1>
+        <p>
+          Choose an in-person training membership suited to your experience level. Submit an enquiry or visit our campus to review batch timings and complete registration.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="plans-grid" id="membership-plans-mount"></div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--bg-white);border-block:1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Schedules</div>
+            <h2 class="section-title">Classroom Batch Timings</h2>
+            <p class="section-subtitle">Batch start dates and seat counts are confirmed at the institute admissions desk.</p>
+          </div>
+          <a href="./contact.html?type=visit" class="btn btn-primary btn-sm">Schedule a Campus Visit</a>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Batch</th><th>Days</th><th>Timings</th><th>Programmes</th><th>Format</th></tr>
+            </thead>
+            <tbody id="membership-schedules-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="./membership.js"></script>
+</body>
+</html>

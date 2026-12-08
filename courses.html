@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training Programmes — SAMPLE Trading Academy</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script src="./theme-init.js"></script>
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./layout.css">
+  <link rel="stylesheet" href="./pages.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-eyebrow">In-Person Classroom Curriculum</div>
+        <h1>Training Programmes</h1>
+        <p>
+          Explore structured classroom training tracks taught in person at our institute. Select a programme to inspect its syllabus and submit an admission enquiry.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="filter-toolbar">
+          <div class="category-pills" id="category-pills" role="group" aria-label="Programme category filters"></div>
+
+          <div class="toolbar-controls">
+            <input type="search" id="course-search" class="form-control toolbar-search" placeholder="Search programmes..." aria-label="Search programmes">
+            <select id="level-filter" class="form-control toolbar-select" aria-label="Filter by difficulty">
+              <option value="All">All Levels</option>
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="results-count" class="text-muted" style="font-size:0.88rem;margin-bottom:1.25rem;"></p>
+
+        <div class="courses-grid" id="marketplace-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="./courses.js"></script>
+</body>
+</html>
